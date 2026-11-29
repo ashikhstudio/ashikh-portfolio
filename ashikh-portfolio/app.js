@@ -659,6 +659,17 @@
     }, site.hidden ? 0 : 300);
   }
 
+  /* ---------------- DEEP LINK: open project from URL hash ---------------- */
+  function openFromHash() {
+    const h = (location.hash || '').replace(/^#/, '');
+    if (!h.startsWith('project-')) return;
+    const slug = h.slice('project-'.length);
+    const idx = projects.findIndex((p) => p.name.toLowerCase().replace(/\s+/g, '-') === slug);
+    if (idx !== -1) openProject(idx);
+  }
+  openFromHash();
+  window.addEventListener('hashchange', openFromHash);
+
   /* ---------------- INIT REVEALS ---------------- */
   observeReveals(document);
 })();
