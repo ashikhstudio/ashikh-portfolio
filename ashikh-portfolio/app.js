@@ -47,8 +47,8 @@
     {
       id: '18.', name: 'Kopi Senja', category: 'Ai Video',
       desc: 'Self-directed AI spec ad — a cinematic coffee-brand film',
-      image: img('f_auto,q_auto:good,w_1200/v1795275698/Thumbnail_yziexd.png'),
-      heroImage: img('f_auto,q_auto:good,w_2000/v1795275698/Hero_banner_BG_wbfkfq.png'),
+      image: img('f_auto,q_auto:good,w_1200/v1796132668/Thumbnail_xzeayt.png'),
+      heroImage: img('f_auto,q_auto:good,w_2000/v1796132710/Hero_cover_p2dvki.png'),
       client: 'Self-Directed', role: 'AI Motion Designer & Creative Director', year: '2026',
       overview: 'KOPI SENJA — a self-directed AI spec ad for a fictional coffee brand, built entirely through a generative film pipeline. The 10-second spot leans into warm, atmospheric art direction and product-forward storytelling, showing how AI tools can carry a complete, mood-driven brand film from concept to final cut.',
       challenges: 'Capturing the warm, inviting mood of a coffee brand — steam, light, texture, and product appeal — convincingly in a short cinematic spot made entirely with generative AI.',
@@ -56,9 +56,9 @@
       resultsText: 'The result is a polished, atmospheric spec ad that demonstrates a complete AI-driven film workflow and a coherent, appetite-appeal brand identity.',
       resultsStats: [{ value: '10s', label: 'Spec Ad' }, { value: '100%', label: 'AI-Generated' }, { value: 'End-to-End', label: 'Workflow' }],
       gallery: [
-        'f_auto,q_auto,w_1600/v1795275698/Hero_banner_vxvf3f.png'
+        'f_auto,q_auto,w_1600/v1796132675/Cover_hg9hor.png'
       ].map(img),
-      projectVideo: vid('v1795275881/KOPI_SENJA_Spec_Ad_Final_10s_v2_bfjtwp.mp4')
+      projectVideo: vid('v1796132988/Kopi_Senja_k3s9ao.mp4')
     },
     {
       id: '01.', name: 'AI Trainer System', category: 'Ai Video',
