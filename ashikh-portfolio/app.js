@@ -42,7 +42,7 @@
       gallery: [
         'f_auto,q_auto,w_1600/v1795276046/Project_page_hero_jkjznt.jpg'
       ].map(img),
-      projectVideo: vid('v1795275973/LUMEA_Spec_Ad_Final_v5_hiadts.mp4')
+      projectVideo: vid('v1796226004/LUMEA_Spec_Ad_Final_v8_bb4dzc.mp4')
     },
     {
       id: '18.', name: 'Kopi Senja', category: 'Ai Video', subcategory: 'Product Ads',
