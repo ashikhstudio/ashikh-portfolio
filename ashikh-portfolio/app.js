@@ -13,7 +13,7 @@
   /* ---------------- DATA ---------------- */
   const projects = [
     {
-      id: '19.', name: 'Pulse', category: 'Ai Video',
+      id: '19.', name: 'Pulse', category: 'Ai Video', subcategory: 'Product Ads',
       desc: 'Self-directed AI spec ad — a cinematic product film with packshot',
       image: img('f_auto,q_auto:good,w_1200/v1795275526/Thumbnail_mlzopk.png'),
       heroImage: img('f_auto,q_auto:good,w_2000/v1795275526/Hero_background_xpw5jk.png'),
@@ -29,7 +29,7 @@
       projectVideo: vid('v1795275674/PULSE_Spec_Ad_Final_mgfeu4.mp4')
     },
     {
-      id: '17.', name: 'Lumea', category: 'Ai Video',
+      id: '17.', name: 'Lumea', category: 'Ai Video', subcategory: 'Product Ads',
       desc: 'Self-directed AI spec ad — a cinematic brand film for a fictional product',
       image: img('f_auto,q_auto:good,w_1200/v1795276123/Thumbnail_bqtqpy.png'),
       heroImage: img('f_auto,q_auto:good,w_2000/v1795276049/Project_page_hero_BG_pe78fv.png'),
@@ -45,7 +45,7 @@
       projectVideo: vid('v1795275973/LUMEA_Spec_Ad_Final_v5_hiadts.mp4')
     },
     {
-      id: '18.', name: 'Kopi Senja', category: 'Ai Video',
+      id: '18.', name: 'Kopi Senja', category: 'Ai Video', subcategory: 'Product Ads',
       desc: 'Self-directed AI spec ad — a cinematic coffee-brand film',
       image: img('f_auto,q_auto:good,w_1200/v1796132668/Thumbnail_xzeayt.png'),
       heroImage: img('f_auto,q_auto:good,w_2000/v1796132710/Hero_cover_p2dvki.png'),
@@ -61,7 +61,7 @@
       projectVideo: vid('v1796132988/Kopi_Senja_k3s9ao.mp4')
     },
     {
-      id: '01.', name: 'AI Trainer System', category: 'Ai Video',
+      id: '01.', name: 'AI Trainer System', category: 'Ai Video', subcategory: 'Brand Films',
       desc: 'A cinematic AI-generated promo for a smart driver-training platform',
       image: img('v1787680298/AI_Training_fhfsmk.png'),
       client: 'Yas Driving School', role: 'AI Motion Designer', year: '2025',
@@ -77,7 +77,7 @@
       projectVideo: vid('v1787681515/Ai_trainer_jta0gx.mp4')
     },
     {
-      id: '02.', name: 'PLUG N GO', category: 'Ai Video',
+      id: '02.', name: 'PLUG N GO', category: 'Ai Video', subcategory: 'UGC / Social',
       desc: "A vertical social campaign for Abu Dhabi Mobility's EV charging app",
       image: img('v1787681972/Screenshot_2026-08-25_at_10.15.50_PM_ilz2h9.png'),
       client: 'Abu Dhabi Mobility', role: 'AI Motion Designer', year: '2025',
@@ -97,7 +97,7 @@
       vertical: true
     },
     {
-      id: '03.', name: 'ARVEX', category: 'Ai Video',
+      id: '03.', name: 'ARVEX', category: 'Ai Video', subcategory: 'Brand Films',
       desc: 'A self-directed concept project exploring AI-driven product design and film',
       image: img('v1788636278/Screenshot_2026-09-05_at_11.20.52_PM_xgsfvq.png'),
       client: 'Self-Directed', role: 'AI Motion Designer & Creative Director', year: '2025',
@@ -117,7 +117,7 @@
       projectVideo: vid('v1788635992/ARVEX_Green_2_jrjf5b.mp4')
     },
     {
-      id: '04.', name: 'ARXEN', category: 'Ai Video',
+      id: '04.', name: 'ARXEN', category: 'Ai Video', subcategory: 'Product Ads',
       desc: 'A self-directed concept project: a fictional open-ear earbud brand, designed and filmed end to end',
       image: img('v1787687819/Screenshot_2026-08-25_at_11.55.36_PM_uipvfg.png'),
       client: 'Self-Directed', role: 'AI Motion Designer & Creative Director', year: '2025',
@@ -363,6 +363,8 @@
   ].map(img);
 
   const categories = ['All', 'Branding', 'Presentations', 'Ai Video', 'Product Design', 'Motion Graphics'];
+  // Sub-categories shown as a second row of chips when the 'Ai Video' tab is active
+  const subcategories = { 'Ai Video': ['All AI Video', 'Product Ads', 'UGC / Social', 'Brand Films'] };
 
   /* ---------------- HELPERS ---------------- */
   const $ = (s, r) => (r || document).querySelector(s);
@@ -492,21 +494,46 @@
 
   /* ---------------- WORKS ---------------- */
   let activeCategory = 'All';
+  let activeSub = null; // null = all sub-categories
   const tabsWrap = $('#work-tabs'), track = $('#projects-container');
+
+  // Sub-tab styling (kept here so only app.js needs updating)
+  (function () {
+    const st = document.createElement('style');
+    st.textContent =
+      '.subtabs{flex-basis:100%;display:flex;flex-wrap:wrap;gap:10px;margin-top:6px;}' +
+      '.subtab{padding:6px 16px;border-radius:9999px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;' +
+      'border:1px solid rgba(255,255,255,.08);color:rgba(255,255,255,.5);transition:all .3s;}' +
+      '.subtab:hover{border-color:rgba(var(--neon-rgb),.5);color:#fff;}' +
+      '.subtab.active{border-color:var(--neon);color:var(--neon);}';
+    document.head.appendChild(st);
+  })();
 
   function renderTabs() {
     tabsWrap.innerHTML = '';
     categories.forEach((cat) => {
       const b = el(`<button type="button" class="tab${cat === activeCategory ? ' active' : ''}">${esc(cat)}</button>`);
-      b.addEventListener('click', () => { activeCategory = cat; renderTabs(); renderCards(); track.scrollTo({ left: 0, behavior: 'smooth' }); });
+      b.addEventListener('click', () => { activeCategory = cat; activeSub = null; renderTabs(); renderCards(); track.scrollTo({ left: 0, behavior: 'smooth' }); });
       tabsWrap.appendChild(b);
     });
+    const subs = subcategories[activeCategory];
+    if (subs) {
+      const row = el('<div class="subtabs"></div>');
+      subs.forEach((sub, i) => {
+        const val = i === 0 ? null : sub;
+        const b = el(`<button type="button" class="subtab${val === activeSub ? ' active' : ''}">${esc(sub)}</button>`);
+        b.addEventListener('click', () => { activeSub = val; renderTabs(); renderCards(); track.scrollTo({ left: 0, behavior: 'smooth' }); });
+        row.appendChild(b);
+      });
+      tabsWrap.appendChild(row);
+    }
   }
 
   function renderCards() {
     track.innerHTML = '';
     projects.forEach((p, idx) => {
       if (activeCategory !== 'All' && p.category !== activeCategory) return;
+      if (activeSub && p.subcategory !== activeSub) return;
       const card = el(`
         <button type="button" class="card" aria-label="Open case study: ${esc(p.name)}">
           <div class="card__img"><img src="${p.image}" alt="${esc(p.name)}" class="${p.position || ''}" referrerpolicy="no-referrer" loading="lazy"></div>
