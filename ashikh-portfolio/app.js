@@ -13,20 +13,20 @@
   /* ---------------- DATA ---------------- */
   const projects = [
     {
-      id: '19.', name: 'Pulse', category: 'Ai Video', subcategory: 'Product Ads',
-      desc: 'Self-directed AI spec ad — a cinematic product film with packshot',
-      image: img('f_auto,q_auto:good,w_1200/v1795275526/Thumbnail_mlzopk.png'),
-      heroImage: img('f_auto,q_auto:good,w_2000/v1795275526/Hero_background_xpw5jk.png'),
+      id: '18.', name: 'Kopi Senja', category: 'Ai Video', subcategory: 'Product Ads',
+      desc: 'Self-directed AI spec ad — a cinematic coffee-brand film',
+      image: img('f_auto,q_auto:good,w_1200/v1796132668/Thumbnail_xzeayt.png'),
+      heroImage: img('f_auto,q_auto:good,w_2000/v1796132710/Hero_cover_p2dvki.png'),
       client: 'Self-Directed', role: 'AI Motion Designer & Creative Director', year: '2026',
-      overview: 'PULSE — a self-directed AI spec ad for a fictional product, produced end to end with a generative film pipeline. The spot pairs dynamic, energetic motion with a clean hero packshot, showing how AI tools can deliver a punchy, product-led commercial with a consistent, high-energy brand look.',
-      challenges: 'Delivering a high-energy product commercial — fast motion, bold lighting, and a clean hero packshot — fully through generative AI while keeping the product form and brand feel consistent.',
-      solutions: 'I developed an energetic visual system and a matching hero packshot, using precise prompting and style references to keep Pulse coherent across every shot, then edited it into a tight, punchy spec ad.',
-      resultsText: 'The result is a dynamic, product-led spec ad that proves out a complete AI film workflow with a bold, consistent brand identity from first frame to packshot.',
-      resultsStats: [{ value: 'Spec Ad', label: 'Product Film' }, { value: '100%', label: 'AI-Generated' }, { value: 'End-to-End', label: 'Workflow' }],
+      overview: 'KOPI SENJA — a self-directed AI spec ad for a fictional coffee brand, built entirely through a generative film pipeline. The 10-second spot leans into warm, atmospheric art direction and product-forward storytelling, showing how AI tools can carry a complete, mood-driven brand film from concept to final cut.',
+      challenges: 'Capturing the warm, inviting mood of a coffee brand — steam, light, texture, and product appeal — convincingly in a short cinematic spot made entirely with generative AI.',
+      solutions: 'I built a consistent visual language around warm light and close product detail, using careful prompting and references so the Kopi Senja look held across every shot, then cut it into a tight 10-second ad.',
+      resultsText: 'The result is a polished, atmospheric spec ad that demonstrates a complete AI-driven film workflow and a coherent, appetite-appeal brand identity.',
+      resultsStats: [{ value: '10s', label: 'Spec Ad' }, { value: '100%', label: 'AI-Generated' }, { value: 'End-to-End', label: 'Workflow' }],
       gallery: [
-        'f_auto,q_auto,w_1600/v1795275524/PULSE_packshot_b02uw6.png'
+        'f_auto,q_auto,w_1600/v1796132675/Cover_hg9hor.png'
       ].map(img),
-      projectVideo: vid('v1795275674/PULSE_Spec_Ad_Final_mgfeu4.mp4')
+      projectVideo: vid('v1796132988/Kopi_Senja_k3s9ao.mp4')
     },
     {
       id: '17.', name: 'Lumea', category: 'Ai Video', subcategory: 'Product Ads',
@@ -45,20 +45,20 @@
       projectVideo: vid('v1796226004/LUMEA_Spec_Ad_Final_v8_bb4dzc.mp4')
     },
     {
-      id: '18.', name: 'Kopi Senja', category: 'Ai Video', subcategory: 'Product Ads',
-      desc: 'Self-directed AI spec ad — a cinematic coffee-brand film',
-      image: img('f_auto,q_auto:good,w_1200/v1796132668/Thumbnail_xzeayt.png'),
-      heroImage: img('f_auto,q_auto:good,w_2000/v1796132710/Hero_cover_p2dvki.png'),
+      id: '19.', name: 'Pulse', category: 'Ai Video', subcategory: 'Product Ads',
+      desc: 'Self-directed AI spec ad — a cinematic product film with packshot',
+      image: img('f_auto,q_auto:good,w_1200/v1795275526/Thumbnail_mlzopk.png'),
+      heroImage: img('f_auto,q_auto:good,w_2000/v1795275526/Hero_background_xpw5jk.png'),
       client: 'Self-Directed', role: 'AI Motion Designer & Creative Director', year: '2026',
-      overview: 'KOPI SENJA — a self-directed AI spec ad for a fictional coffee brand, built entirely through a generative film pipeline. The 10-second spot leans into warm, atmospheric art direction and product-forward storytelling, showing how AI tools can carry a complete, mood-driven brand film from concept to final cut.',
-      challenges: 'Capturing the warm, inviting mood of a coffee brand — steam, light, texture, and product appeal — convincingly in a short cinematic spot made entirely with generative AI.',
-      solutions: 'I built a consistent visual language around warm light and close product detail, using careful prompting and references so the Kopi Senja look held across every shot, then cut it into a tight 10-second ad.',
-      resultsText: 'The result is a polished, atmospheric spec ad that demonstrates a complete AI-driven film workflow and a coherent, appetite-appeal brand identity.',
-      resultsStats: [{ value: '10s', label: 'Spec Ad' }, { value: '100%', label: 'AI-Generated' }, { value: 'End-to-End', label: 'Workflow' }],
+      overview: 'PULSE — a self-directed AI spec ad for a fictional product, produced end to end with a generative film pipeline. The spot pairs dynamic, energetic motion with a clean hero packshot, showing how AI tools can deliver a punchy, product-led commercial with a consistent, high-energy brand look.',
+      challenges: 'Delivering a high-energy product commercial — fast motion, bold lighting, and a clean hero packshot — fully through generative AI while keeping the product form and brand feel consistent.',
+      solutions: 'I developed an energetic visual system and a matching hero packshot, using precise prompting and style references to keep Pulse coherent across every shot, then edited it into a tight, punchy spec ad.',
+      resultsText: 'The result is a dynamic, product-led spec ad that proves out a complete AI film workflow with a bold, consistent brand identity from first frame to packshot.',
+      resultsStats: [{ value: 'Spec Ad', label: 'Product Film' }, { value: '100%', label: 'AI-Generated' }, { value: 'End-to-End', label: 'Workflow' }],
       gallery: [
-        'f_auto,q_auto,w_1600/v1796132675/Cover_hg9hor.png'
+        'f_auto,q_auto,w_1600/v1795275524/PULSE_packshot_b02uw6.png'
       ].map(img),
-      projectVideo: vid('v1796132988/Kopi_Senja_k3s9ao.mp4')
+      projectVideo: vid('v1795275674/PULSE_Spec_Ad_Final_mgfeu4.mp4')
     },
     {
       id: '01.', name: 'AI Trainer System', category: 'Ai Video', subcategory: 'Brand Films',
