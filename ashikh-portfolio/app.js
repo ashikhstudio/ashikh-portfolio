@@ -362,7 +362,7 @@
     'v1775390905/kabrimini_nhcfi5.png'
   ].map(img);
 
-  const categories = ['All', 'Branding', 'Presentations', 'Ai Video', 'Product Design', 'Motion Graphics'];
+  const categories = ['All', 'Branding', 'Ai Video', 'Presentations', 'Product Design', 'Motion Graphics'];
   // Sub-categories shown as a second row of chips when the 'Ai Video' tab is active
   const subcategories = { 'Ai Video': ['All AI Video', 'Product Ads', 'UGC / Social', 'Brand Films'] };
 
