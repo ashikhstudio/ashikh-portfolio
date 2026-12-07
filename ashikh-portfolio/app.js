@@ -97,6 +97,38 @@
       vertical: true
     },
     {
+      id: '20.', name: 'Zero Emission', category: 'Ai Video', subcategory: 'Brand Films',
+      desc: 'A cinematic brand film for a public EV charging network in the UAE',
+      image: img('f_auto,q_auto:good,w_1200/v1796614728/ZeroEmission_Thumbnail_evmtvv.png'),
+      heroImage: img('f_auto,q_auto:good,w_2000/v1796614731/ZeroEmission_Hero_pth56p.png'),
+      client: 'Tatweer', role: 'AI Motion Designer & Creative Director', year: '2026',
+      overview: 'ZERO EMISSION — a two-minute brand film for the public EV charging project launched by Tatweer and PLUG N GO in support of the UAE goal of net-zero emissions by 2050. The film follows everyday drivers across Abu Dhabi as they find a charger, plug in and manage the whole session from an app, framing sustainable mobility as a natural part of daily life. It was produced as a hybrid, with AI-generated scenes carrying most of the story and a handful of live-action shots grounding it in the real network.',
+      challenges: 'Explaining a new public charging service — AC and fast DC options, app-based sessions and access for individual drivers — in a way that felt aspirational and human rather than technical, while staying true to the real charger design and the UAE setting.',
+      solutions: 'I built the film around a simple user journey — discover, plug in, charge, go — generating the cinematic lifestyle scenes with AI and blending them seamlessly with three to four live-action shots, alongside close product detail on the chargers and clean app UI moments. A warm teal and gold grade ties the Abu Dhabi skyline, the charger branding and the interface into one consistent look.',
+      resultsText: 'The result is a polished launch film that communicates the network, the charging experience and the national net-zero vision in just over two minutes, ready for launch events and digital channels.',
+      resultsStats: [{ value: '2 min', label: 'Brand Film' }, { value: 'AI + Live', label: 'Hybrid Production' }, { value: '2050', label: 'Net-Zero Goal' }],
+      gallery: [
+        'f_auto,q_auto,w_1600/v1796614731/ZeroEmission_Hero_pth56p.png'
+      ].map(img),
+      projectVideo: vid('v1796614433/Zero_Emission_xl6wxg.mp4')
+    },
+    {
+      id: '21.', name: 'RITSA', category: 'Ai Video', subcategory: 'Brand Films',
+      desc: 'An AI-generated infographic explainer for a real-time traffic safety analytics platform',
+      image: img('f_auto,q_auto:good,w_1200/v1796614749/Realtime_Traffic_Safety_Thumbnail_uv0se5.png'),
+      heroImage: img('f_auto,q_auto:good,w_2000/v1796614742/Realtime_Traffic_Safety_Hero_fjo1vm.png'),
+      client: 'Tatweer', role: 'AI Motion Designer & Animator', year: '2026',
+      overview: 'RITSA (Real-Time Intelligent Traffic Safety Analytics) — a two-minute infographic explainer for a platform that turns crash data into safer roads. The film walks through integrated road safety analysis, identifying and prioritising high-risk locations, proactive risk prediction from near-miss events and a before-and-after evaluation of every safety intervention.',
+      challenges: 'The platform combines many data sources — road characteristics, historical trends, time patterns, traffic conditions, weather and violations — into one analytics system. The challenge was making that complexity clear to government decision-makers in a short film without losing the depth of the product.',
+      solutions: 'I generated every visual with AI, building a consistent holographic dashboard language on an isometric night city where roads glow green, amber and red by risk level, then added all titles, labels and data callouts as motion typography in After Effects. Each chapter builds on the same live map, moving from data sources to hotspots, prediction, a control-room decision moment and finally a before-and-after view that shows the risk score falling.',
+      resultsText: 'The result is a clear, high-impact explainer that presents RITSA as a complete safety workflow — from detection to action to proof of results — ready for stakeholder presentations and events.',
+      resultsStats: [{ value: '2 min', label: 'Explainer' }, { value: '100%', label: 'AI-Generated Visuals' }, { value: '6', label: 'Data Sources' }],
+      gallery: [
+        'f_auto,q_auto,w_1600/v1796614742/Realtime_Traffic_Safety_Hero_fjo1vm.png'
+      ].map(img),
+      projectVideo: vid('v1796614403/Realtime_Traffic_Safety_ivukfa.mp4')
+    },
+    {
       id: '03.', name: 'ARVEX', category: 'Ai Video', subcategory: 'Brand Films',
       desc: 'A self-directed concept project exploring AI-driven product design and film',
       image: img('v1788636278/Screenshot_2026-09-05_at_11.20.52_PM_xgsfvq.png'),
