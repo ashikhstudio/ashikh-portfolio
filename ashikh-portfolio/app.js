@@ -61,22 +61,6 @@
       projectVideo: vid('v1795275674/PULSE_Spec_Ad_Final_mgfeu4.mp4')
     },
     {
-      id: '01.', name: 'AI Trainer System', category: 'Ai Video', subcategory: 'Brand Films',
-      desc: 'A cinematic AI-generated promo for a smart driver-training platform',
-      image: img('v1787680298/AI_Training_fhfsmk.png'),
-      client: 'Yas Driving School', role: 'AI Motion Designer', year: '2025',
-      overview: 'A cinematic AI-generated promo for a smart driver-training platform. Combines a product UI reveal — real-time driving score, reaction time, and safety metrics — with a sensor-driven vehicle sequence and animated data visualizations. Concept to final render built through an AI motion workflow.',
-      challenges: 'Creating a cohesive 60-second narrative that seamlessly blends product UI, real-world driving footage, and AI-generated cinematic sequences into a single compelling story.',
-      solutions: 'Developed an end-to-end AI motion pipeline using generative video tools, custom motion graphics, and compositing techniques to create a unified visual language that feels both high-tech and emotionally engaging.',
-      resultsText: 'The final deliverable is a polished, broadcast-ready promo that positions the AI Trainer System as the future of driver education — smart, safe, and fully automated.',
-      resultsStats: [{ value: '60s', label: 'AI Film' }, { value: 'UI+3D', label: 'Mixed Media' }, { value: '100%', label: 'AI-Driven' }],
-      gallery: [
-        'v1787680298/AI_Training_fhfsmk.png', 'v1787680300/AI_Training_02_ty9wpu.png', 'v1787680300/AI_Training_01_uems42.png',
-        'v1787680334/Screenshot_2026-08-25_at_9.47.38_PM_gmbzml.png', 'v1787680300/AI_Training_03_pmiqn0.png', 'v1787680338/Screenshot_2026-08-25_at_9.46.54_PM_k2ceje.png'
-      ].map(img),
-      projectVideo: vid('v1787681515/Ai_trainer_jta0gx.mp4')
-    },
-    {
       id: '02.', name: 'PLUG N GO', category: 'Ai Video', subcategory: 'UGC / Social',
       desc: "A vertical social campaign for Abu Dhabi Mobility's EV charging app",
       image: img('v1787681972/Screenshot_2026-08-25_at_10.15.50_PM_ilz2h9.png'),
@@ -127,6 +111,22 @@
         'f_auto,q_auto,w_1600/v1796614742/Realtime_Traffic_Safety_Hero_fjo1vm.png'
       ].map(img),
       projectVideo: vid('v1796614403/Realtime_Traffic_Safety_ivukfa.mp4')
+    },
+    {
+      id: '01.', name: 'AI Trainer System', category: 'Ai Video', subcategory: 'Brand Films',
+      desc: 'A cinematic AI-generated promo for a smart driver-training platform',
+      image: img('v1787680298/AI_Training_fhfsmk.png'),
+      client: 'Yas Driving School', role: 'AI Motion Designer', year: '2025',
+      overview: 'A cinematic AI-generated promo for a smart driver-training platform. Combines a product UI reveal — real-time driving score, reaction time, and safety metrics — with a sensor-driven vehicle sequence and animated data visualizations. Concept to final render built through an AI motion workflow.',
+      challenges: 'Creating a cohesive 60-second narrative that seamlessly blends product UI, real-world driving footage, and AI-generated cinematic sequences into a single compelling story.',
+      solutions: 'Developed an end-to-end AI motion pipeline using generative video tools, custom motion graphics, and compositing techniques to create a unified visual language that feels both high-tech and emotionally engaging.',
+      resultsText: 'The final deliverable is a polished, broadcast-ready promo that positions the AI Trainer System as the future of driver education — smart, safe, and fully automated.',
+      resultsStats: [{ value: '60s', label: 'AI Film' }, { value: 'UI+3D', label: 'Mixed Media' }, { value: '100%', label: 'AI-Driven' }],
+      gallery: [
+        'v1787680298/AI_Training_fhfsmk.png', 'v1787680300/AI_Training_02_ty9wpu.png', 'v1787680300/AI_Training_01_uems42.png',
+        'v1787680334/Screenshot_2026-08-25_at_9.47.38_PM_gmbzml.png', 'v1787680300/AI_Training_03_pmiqn0.png', 'v1787680338/Screenshot_2026-08-25_at_9.46.54_PM_k2ceje.png'
+      ].map(img),
+      projectVideo: vid('v1787681515/Ai_trainer_jta0gx.mp4')
     },
     {
       id: '03.', name: 'ARVEX', category: 'Ai Video', subcategory: 'Brand Films',
