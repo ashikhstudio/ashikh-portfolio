@@ -109,7 +109,7 @@
       projectVideo: vid('v1795275674/PULSE_Spec_Ad_Final_mgfeu4.mp4')
     },
     {
-      id: '02.', name: 'PLUG N GO', category: 'Ai Video', subcategory: 'UGC / Social',
+      id: '02.', name: 'PLUG N GO', slug: 'plug-n-go-ai-video', category: 'Ai Video', subcategory: 'UGC / Social',
       desc: "A vertical social campaign for Abu Dhabi Mobility's EV charging app",
       image: img('v1787681972/Screenshot_2026-08-25_at_10.15.50_PM_ilz2h9.png'),
       client: 'Abu Dhabi Mobility', role: 'AI Motion Designer', year: '2025',
@@ -180,7 +180,7 @@
       ].map(img)
     },
     {
-      id: '06.', name: 'Plug N Go', category: 'Branding',
+      id: '06.', name: 'Plug N Go', slug: 'plug-n-go-branding', category: 'Branding',
       desc: 'Logo branding for Abu Dhabi Mobility EV charging app and chargers',
       image: img('v1784225077/Plug_N_Go_BG_fnum4l.png'),
       client: 'Abu Dhabi Mobility', role: 'Lead Graphic Designer', year: '2025',
@@ -650,6 +650,9 @@
     }, 300);
   }
 
+  // URL slug for a project: explicit `slug` if set, otherwise made from the name
+  const projectSlug = (p) => p.slug || p.name.toLowerCase().replace(/\s+/g, '-');
+
   function openProject(idx) {
     const p = projects[idx];
     currentProject = idx;
@@ -714,7 +717,7 @@
       window.scrollTo(0, 0);
       requestAnimationFrame(() => projectView.classList.remove('hide'));
       $$('.gallery-item > div, .gallery-grid > div, .project__video > div', projectView).forEach((n) => revealObserver.observe(n));
-      history.replaceState(null, '', '#project-' + p.name.toLowerCase().replace(/\s+/g, '-'));
+      history.replaceState(null, '', '#project-' + projectSlug(p));
     }, site.hidden ? 0 : 300);
   }
 
@@ -723,7 +726,9 @@
     const h = (location.hash || '').replace(/^#/, '');
     if (!h.startsWith('project-')) return;
     const slug = h.slice('project-'.length);
-    const idx = projects.findIndex((p) => p.name.toLowerCase().replace(/\s+/g, '-') === slug);
+    let idx = projects.findIndex((p) => projectSlug(p) === slug);
+    // fallback for old links made from the name (e.g. #project-plug-n-go)
+    if (idx < 0) idx = projects.findIndex((p) => p.name.toLowerCase().replace(/\s+/g, '-') === slug);
     if (idx !== -1) openProject(idx);
   }
   openFromHash();
